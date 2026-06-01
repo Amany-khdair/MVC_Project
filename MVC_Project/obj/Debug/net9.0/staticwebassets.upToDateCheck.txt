@@ -1,6 +1,6 @@
 wwwroot\css\style.css
 wwwroot\favicon.ico
-wwwroot\js\site.js
+wwwroot\js\scripts.js
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
@@ -63,7 +63,7 @@ wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
 C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\wwwroot\css\style.css
 C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\wwwroot\favicon.ico
-C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\wwwroot\js\site.js
+C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\wwwroot\js\scripts.js
 C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
 C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
 C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
