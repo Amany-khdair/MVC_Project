@@ -1,4 +1,5 @@
 using Microsoft.AspNetCore.Mvc;
+using MVC_Project.Data;
 using MVC_Project.Models;
 using System.Diagnostics;
 
@@ -7,7 +8,7 @@ namespace MVC_Project.Controllers
     public class HomeController : Controller
     {
         private readonly ILogger<HomeController> _logger;
-
+        ApplicationDbContext context = new ApplicationDbContext();
         public HomeController(ILogger<HomeController> logger)
         {
             _logger = logger;
@@ -15,6 +16,8 @@ namespace MVC_Project.Controllers
 
         public IActionResult Index()
         {
+            ViewBag.categories = context.Categories.ToList();
+            ViewBag.products = context.Products.ToList();
             return View();
         }
 
