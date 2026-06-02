@@ -3,8 +3,9 @@ using MVC_Project.Data;
 using MVC_Project.Models;
 using System.Diagnostics;
 
-namespace MVC_Project.Controllers
+namespace MVC_Project.areas.User.Controllers
 {
+    [Area("User")]
     public class HomeController : Controller
     {
         private readonly ILogger<HomeController> _logger;
