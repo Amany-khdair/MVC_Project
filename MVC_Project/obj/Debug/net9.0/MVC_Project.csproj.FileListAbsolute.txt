@@ -227,5 +227,10 @@ C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_P
 C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\obj\Debug\net9.0\compressed\lq5mdzfggi-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\obj\Debug\net9.0\MVC_Proj.BE269BAE.Up2Date
 C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\obj\Debug\net9.0\scopedcss\areas\User\Views\Shared\_Layout.cshtml.rz.scp.css
-C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\obj\Debug\net9.0\compressed\o7g1fc2rwg-{0}-puwj6hwud9-puwj6hwud9.gz
-C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\obj\Debug\net9.0\compressed\9dzxek3qk9-{0}-puwj6hwud9-puwj6hwud9.gz
+C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\obj\Debug\net9.0\scopedcss\areas\Admin\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\obj\Debug\net9.0\compressed\o7g1fc2rwg-{0}-daxdj2rtc1-daxdj2rtc1.gz
+C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\obj\Debug\net9.0\compressed\9dzxek3qk9-{0}-daxdj2rtc1-daxdj2rtc1.gz
+C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\obj\Debug\net9.0\compressed\qlybftfh9u-{0}-n5ymwgq81j-n5ymwgq81j.gz
+C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\obj\Debug\net9.0\compressed\ib06hm6439-{0}-1hv3trd69r-1hv3trd69r.gz
+C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\obj\Debug\net9.0\compressed\6zkpbg3ywo-{0}-x53r6p9qv8-x53r6p9qv8.gz
+C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\obj\Debug\net9.0\compressed\dbknvbpbv0-{0}-zrfgnd05mz-zrfgnd05mz.gz

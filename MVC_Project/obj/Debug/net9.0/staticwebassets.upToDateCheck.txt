@@ -61,6 +61,16 @@ wwwroot\lib\jquery\dist\jquery.slim.js
 wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
+wwwroot\Admin\css\adminlte.min.css
+wwwroot\Admin\css\adminlte.min.css.map
+wwwroot\Admin\images\user1-128x128.jpg
+wwwroot\Admin\images\user2-160x160.jpg
+wwwroot\Admin\images\user3-128x128.jpg
+wwwroot\Admin\images\user8-128x128.jpg
+wwwroot\Admin\images\AdminLTELogo.png
+wwwroot\Admin\js\adminlte.min.js
+wwwroot\Admin\js\adminlte.min.js.map
+wwwroot\models\shopper-basket.glb
 C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\wwwroot\css\style.css
 C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\wwwroot\favicon.ico
 C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\wwwroot\js\scripts.js
@@ -123,3 +133,7 @@ C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_P
 C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\wwwroot\lib\jquery\dist\jquery.slim.min.js
 C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\wwwroot\lib\jquery\dist\jquery.slim.min.map
 C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\wwwroot\lib\jquery\LICENSE.txt
+C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\wwwroot\Admin\css\adminlte.min.css
+C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\wwwroot\Admin\css\adminlte.min.css.map
+C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\wwwroot\Admin\js\adminlte.min.js
+C:\Users\hp\Desktop\FullStack course\Bach-End and ASP.Net\app1\MVC_Project\MVC_Project\wwwroot\Admin\js\adminlte.min.js.map
